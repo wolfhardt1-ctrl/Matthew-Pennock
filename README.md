@@ -1,1 +1,2 @@
-# Matthew-Pennock
+Business Intelligence professional with experience in data analysis, reporting, and dashboard development across marketing, brand strategy, and operations projects. Skilled in Power BI, DAX, data modeling, and translating complex datasets into clear, actionable insights. Proven ability to connect analytics with business objectives—supporting growth strategies, campaign performance tracking, and strategic decision-making. Motivated by a passion for turning raw data into compelling visual stories that drive smarter decisions and measurable results.
+
